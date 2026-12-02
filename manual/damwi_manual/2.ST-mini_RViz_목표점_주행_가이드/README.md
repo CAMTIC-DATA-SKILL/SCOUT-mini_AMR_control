@@ -21,10 +21,17 @@ sudo /usr/NX/bin/nxserver --restart
 
 ### 2. rviz 맵 확인
 
+- 기본 자율주행 실행 
 ```bash
 # camtic_dev 안 (터미널 1)
 ros2 launch camtic_bringup camtic_bringup.launch.py    # 바퀴 + 센서 + 자율주행 + 위치 복원
 
+```
+- 라이더 주변 반경 신호 제거 실행
+```bash
+source /root/camtic_ws/install/setup.bash
+source /home/camtic/my_ws/install/setup.bash
+ros2 launch st_custom_bringup st_nav_bringup.launch.py
 ```
 ```bash
 # camtic_dev 안 (터미널 2)
